@@ -74,6 +74,6 @@ To prepare the raw CSV/Excel survey data (`28` initial columns) for reporting, t
 ---
 
 ## 📬 Connect & Contact
-- **GitHub:** [@your-username](https://github.com)
-- **LinkedIn:** [Your Name](https://linkedin.com)
-- **Email:** your.email@example.com
+- **GitHub:** [@ThejuC4](https://github.com)
+- **LinkedIn:** [Theju Ajith](https://linkedin.com/in/theju-ca)
+- **Email:** thejucajith@gmail.com
